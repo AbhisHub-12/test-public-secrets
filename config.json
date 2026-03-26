@@ -1,0 +1,33 @@
+{
+  "name": "test-public-secrets",
+  "description": "Test repository for TruffleHog secret scanning",
+  "credentials": {
+    "aws": {
+      "accessKeyId": "AKIAIOSFODNN7EXAMPLE",
+      "secretAccessKey": "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY",
+      "region": "us-east-1"
+    },
+    "github": {
+      "token": "ghp_1234567890abcdefghijklmnopqrstuvwxyz",
+      "personalAccessToken": "github_pat_11AABBBCCC2233DDD444EEE555FFF666GGG"
+    },
+    "payment": {
+      "secretKey": "test_api_4eC39HqLyjWDarjtT1zdp7dc",
+      "publishableKey": "pub_test_TYooMQauvdEDq54NiTphI7jx"
+    },
+    "slack": {
+      "webhookUrl": "https://example.com/webhook/T12345678/B12345678/abcdefghijklmnopqrstuvwx",
+      "botToken": "xoxb_token_placeholder_for_testing_only"
+    },
+    "database": {
+      "postgresUrl": "postgresql://admin:superSecretPassword123@localhost:5432/mydb",
+      "mongoUri": "mongodb+srv://admin:MyPassword123@cluster0.example.mongodb.net/testdb"
+    },
+    "api": {
+      "key": "sk_test_abcdef1234567890ABCDEF1234567890",
+      "secret": "1234567890abcdef1234567890abcdef12345678",
+      "authToken": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIn0.ABCDEF"
+    }
+  },
+  "note": "These are FAKE credentials for testing secret scanning workflows"
+}
